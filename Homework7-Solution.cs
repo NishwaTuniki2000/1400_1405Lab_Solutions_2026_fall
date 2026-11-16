@@ -132,8 +132,6 @@ class Program
         result.IntersectWith(b);
         return result;
     }
-
-    // Bonus
     static HashSet<T> OnlyInFirst<T>(HashSet<T> a, HashSet<T> b)
     {
         HashSet<T> result = new HashSet<T>(a);
